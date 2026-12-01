@@ -15,7 +15,7 @@ A repeatable workflow for in-depth, objective analysis of U.S. public company ea
 | Python 3.10 or later, git, macOS or Linux (Windows: use WSL) | Runs the scripts |
 | A Google account with access to [NotebookLM](https://notebooklm.google.com) | Creates the notebook and the seven outputs. Plan limits and rate limits apply |
 | [Claude Code](https://claude.com/claude-code) and an Anthropic account | Runs the protocol |
-| [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | The connection between Claude Code and NotebookLM. A **third-party project by Teng Lin (MIT), not part of this repository**; `setup.sh` installs it from the Python package index. It uses unofficial Google interfaces and may stop working |
+| [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | The connection between Claude Code and NotebookLM. A **third-party project by Teng Lin (MIT), not part of this repository**; `setup.sh` installs the tested version (0.7.3) from the Python package index. It uses unofficial Google interfaces and may stop working |
 | Your own market data access (optional) | Valuation, beta, consensus and benchmarks. Without it those parts show as missing |
 
 ### Steps
