@@ -20,6 +20,8 @@ A repeatable workflow for in-depth, objective analysis of U.S. public company ea
 
 ### Steps
 
+Install Claude Code first ([official instructions](https://docs.claude.com/en/docs/claude-code/setup)) and sign in. Check `python3 --version`: the Python that ships with macOS may be older than 3.10.
+
 ```bash
 # 1. Get the project
 git clone https://github.com/yuvalyaakov55-cloud/ai-earnings-analysis-framework.git
@@ -41,6 +43,16 @@ claude
 6. Results: the seven outputs are in your NotebookLM notebook; the memo, data file and scorecard are in `work/TICKER/`.
 
 Copying one command is not enough on its own: the skill, the prompts and the scripts work together, so run Claude Code from the cloned folder.
+
+**Next time** (setup and login are one-time; sign in again only if the check fails):
+
+```bash
+cd ai-earnings-analysis-framework
+source .venv/bin/activate
+claude
+```
+
+NotebookLM writes in the language set on your account; `notebooklm language set en` changes it.
 
 ## What you get
 
@@ -126,7 +138,7 @@ The scorecard is a single interactive page: choose a quarter and range, hide cha
 
 ## Known limitations
 
-- The skill has not yet been tested on a fresh installation from start to finish.
+- The data, verification and scorecard steps were exercised on a second company, with some manual extraction work. Running the slash command alone on a fresh installation, start to finish, has not been tested.
 - NotebookLM drafts have analyzed the wrong quarter, left cells empty although the data was in the sources, and invented analyst questions. This is why the audit step exists.
 - Sector, peer and market benchmarks need dated sources. Without them the cells are N/A.
 - Choosing different peers can change the scores materially.
