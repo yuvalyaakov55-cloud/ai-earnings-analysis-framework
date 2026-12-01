@@ -32,7 +32,7 @@ Follow `sources/sources-list.md` (groups 1-9). Minimum:
 
 - Current quarter: press release, 10-Q (or 6-K / 10-K), CFO commentary or presentation if published, earnings call transcript.
 - History: releases for the previous 8 quarters (9 quarters in total).
-- Two closest listed peers: their latest release plus enough releases for four trailing quarters.
+- Two closest listed peers: their latest release, the prior-quarter release (for the change in growth rate and prior balance sheet), and the 10-Q if the release has no cash-flow statement. Releases for four trailing quarters are needed for debt-maturity cover.
 - Dated market data the user is entitled to use (prices, consensus, short interest, sector and market benchmarks). Without it, those parts stay N/A.
 
 ## 3. Build the notebook
@@ -58,9 +58,9 @@ The script retries rate-limited outputs. Check progress with `notebooklm artifac
 
 ## 6. Build the data file
 
-Create `work/<TICKER>/analysis.json` following `docs/ANALYSIS_SCHEMA.md` (a complete example is in `examples/NVDA-Q3-FY2027/analysis.json`). Extract numbers from the source text, not from the NotebookLM draft. Set `"example": false`.
+Create `work/<TICKER>/analysis.json` following `docs/ANALYSIS_SCHEMA.md` (a complete example is in `examples/NVDA-Q3-FY2027/analysis.json`). Extract numbers from the source text, not from the NotebookLM draft. Set `"example": false`. Follow the unit rules in the schema: convert thousands to millions (`sourceScale`), turn year-to-date cash flows into quarterly values, and record every derived value in `parts`.
 
-Then run `python3 workflow/scripts/verify_values.py work/<TICKER>/analysis.json work/<TICKER>/sources` and resolve every item. Values that are sums of several lines may be listed; confirm each by hand.
+Then run `python3 workflow/scripts/verify_values.py work/<TICKER>/analysis.json work/<TICKER>/sources` and resolve every item. Outlook midpoints are not checked by the script; confirm them by hand.
 
 ## 7. External data
 

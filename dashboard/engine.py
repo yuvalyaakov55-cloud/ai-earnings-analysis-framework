@@ -60,8 +60,10 @@ def compute_series(a):
         j = len(arr) - (lag - i)
         return arr[j] if 0 <= j < len(arr) else None
     def growth(key, i, lag=4):
-        b = back(key, i, lag); v = _div(s[key][i], b); return None if v is None else (v - 1) * 100
-    debt = lambda i: s["std"][i] + s["ltd"][i] + s["lease"][i]
+        b = back(key, i, lag)
+        if b is None or b <= 0: return None  # growth on a zero or negative base is not meaningful
+        v = _div(s[key][i], b); return None if v is None else (v - 1) * 100
+    debt = lambda i: s["std"][i] + s["ltd"][i] + (s["lease"][i] or 0)  # lease: null when not reported separately
     ic = lambda i: s["eq"][i] + debt(i) - s["cashsec"][i]
     avg = lambda k, i: None if i < 1 else (s[k][i] + s[k][i - 1]) / 2
     pct = lambda x, y: lambda i: None if _div(s[x][i], s[y][i]) is None else s[x][i] / s[y][i] * 100
@@ -91,11 +93,11 @@ def peer_metrics(p):
     def safe(f):
         try: return f()
         except (TypeError, ZeroDivisionError, KeyError): return None
-    debt = lambda: g("std") + g("ltd") + g("lease"); r = g("rev")
+    debt = lambda: g("std") + g("ltd") + (g("lease") or 0); r = g("rev")
     mean = lambda a, b: (a + b) / 2
     taxr = lambda: max(g("tax") / g("pretax"), 0)
     f = dict(rev_yoy=lambda: (r / g("rev_ya") - 1) * 100, rev_qoq=lambda: (r / g("rev_prev") - 1) * 100,
-        accel=lambda: (r / g("rev_ya") - 1) * 100 - (g("rev_prev") / g("rev_prev_ya") - 1) * 100, eps_yoy=lambda: (g("eps") / g("eps_ya") - 1) * 100,
+        accel=lambda: (r / g("rev_ya") - 1) * 100 - (g("rev_prev") / g("rev_prev_ya") - 1) * 100, eps_yoy=lambda: (g("eps") / g("eps_ya") - 1) * 100 if g("eps_ya") > 0 else None,
         gm=lambda: g("gp") / r * 100, om=lambda: g("oi") / r * 100, nm=lambda: g("ni") / r * 100, ebm=lambda: (g("oi") + g("da")) / r * 100, rdp=lambda: g("rd") / r * 100,
         sgap=lambda: g("sga") / r * 100, roe=lambda: g("ni") * 4 / mean(g("eq"), g("eq_p")) * 100,
         roic=lambda: g("oi") * (1 - taxr()) * 4 / mean(g("eq") + debt() - g("cash"), g("eq_p") + g("debt_p") - g("cash_p")) * 100,

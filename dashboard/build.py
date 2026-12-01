@@ -23,7 +23,7 @@ def build(analysis):
     cats = [dict(name=c["name"], weight=c["weight"], hidden=c["name"] in hidden, score=None if c["name"] in hidden else c["score"],
                  prior=None if c["name"] in hidden else c["prior"], low=c["low"]) for c in r["cats"]]
     ttm = lambda k: sum(s[k][-4:])
-    debt = s["std"][last] + s["ltd"][last] + s["lease"][last]
+    debt = s["std"][last] + s["ltd"][last] + (s["lease"][last] or 0)
     gains = analysis.get("oneOffGains")
     headline = None
     if not (example and analysis.get("hideOverall")):
@@ -49,6 +49,8 @@ def build(analysis):
     )
     blob = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     html = (HERE / "template.html").read_text(encoding="utf-8")
+    ticker = str(analysis["company"].get("ticker", "")).replace("<", "")
+    html = html.replace("<title>Earnings Scorecard</title>", f"<title>{ticker} Earnings Scorecard</title>")
     return html.replace("/*__DATA__*/null", blob), r
 
 
