@@ -148,3 +148,11 @@ The scorecard is a single interactive page: choose a quarter and range, hide cha
 - Choosing different peers can change the scores materially.
 - The scoring rubric has not yet been validated for run-to-run consistency.
 - Price, consensus and short-interest data come from third parties and often disagree.
+
+## Disclaimer
+
+This project is provided for research and educational purposes only, "as is", without warranty of any kind. Nothing in it or in its outputs is investment, financial, legal or tax advice, or a recommendation to buy or sell any security. The author is not a licensed investment adviser. AI-generated output may be inaccurate or incomplete; verify it against the original filings. You use this project at your own risk, and to the maximum extent permitted by law the author accepts no liability for any loss or damage arising from its use. You are responsible for complying with the terms of the services and data sources you use.
+
+## License
+
+[MIT](LICENSE) © 2026 Yuval Yaakov. Third-party tools and services named here have their own licenses and terms, and company filings and releases belong to their owners.
