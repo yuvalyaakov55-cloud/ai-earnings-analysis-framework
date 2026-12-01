@@ -17,7 +17,10 @@ run() {  # run <name> <command...>
   if printf '%s' "$out" | grep -Eq '"(task_id|note_id)": *"[^"]+"'; then
     echo "started: $name"; done_list="$done_list$name "
   else
-    echo "not started yet: $name"
+    local why
+    why="$(printf '%s' "$out" | grep -oE '"(code|message)": *"[^"]*"' | cut -d'"' -f4 | tr '\n' ' ' | sed 's/ $//')"
+    [ -n "$why" ] || why="$(printf '%s\n' "$out" | grep -v '^[[:space:]]*$' | tail -n 1)"
+    echo "not started yet: $name (${why:-no message returned})"
   fi
 }
 

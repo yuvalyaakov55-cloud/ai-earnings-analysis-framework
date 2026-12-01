@@ -16,5 +16,13 @@ Setup finished. Next:
   notebooklm login                      # sign in with your own Google account
   notebooklm auth check --test          # must report success
   claude                                # start Claude Code in this folder
-  /earnings-analysis TICKER             # type this inside Claude Code
+  /earnings-analysis TICKER             # type this inside Claude Code, not in the shell
 TXT
+if ! command -v claude >/dev/null; then
+  cat <<'TXT'
+
+WARNING: the "claude" command was not found. Install Claude Code for the terminal before step "claude":
+  https://docs.claude.com/en/docs/claude-code/setup
+The editor extension alone does not provide this command.
+TXT
+fi

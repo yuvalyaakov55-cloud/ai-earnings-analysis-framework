@@ -20,7 +20,10 @@ A repeatable workflow for in-depth, objective analysis of U.S. public company ea
 
 ### Steps
 
-Install Claude Code first ([official instructions](https://docs.claude.com/en/docs/claude-code/setup)) and sign in. Check `python3 --version`: the Python that ships with macOS may be older than 3.10.
+Before you start:
+
+- Install Claude Code for the terminal ([official instructions](https://docs.claude.com/en/docs/claude-code/setup)) and check that `claude --version` prints a version. An editor extension alone does not provide the `claude` command.
+- Check `python3 --version`: the Python that ships with macOS may be older than 3.10.
 
 ```bash
 # 1. Get the project
@@ -39,7 +42,7 @@ notebooklm auth check --test
 claude
 ```
 
-5. Inside Claude Code type `/earnings-analysis TICKER` (for example `/earnings-analysis NVDA`). Claude Code loads the [skill](.claude/skills/earnings-analysis/SKILL.md) from this folder and asks for permission before running commands.
+5. On first start Claude Code asks you to sign in and whether you trust this folder; choose **Yes**. Then, inside Claude Code (not in the shell), type `/earnings-analysis TICKER` (for example `/earnings-analysis NVDA`). Claude Code loads the [skill](.claude/skills/earnings-analysis/SKILL.md) from this folder and asks for permission before running commands.
 6. Results: the seven outputs are in your NotebookLM notebook; the memo, data file and scorecard are in `work/TICKER/`.
 
 Copying one command is not enough on its own: the skill, the prompts and the scripts work together, so run Claude Code from the cloned folder.
@@ -138,7 +141,8 @@ The scorecard is a single interactive page: choose a quarter and range, hide cha
 
 ## Known limitations
 
-- The data, verification and scorecard steps were exercised on a second company, with some manual extraction work. Running the slash command alone on a fresh installation, start to finish, has not been tested.
+- The slash command was run once on a fresh clone (macOS, with an existing NotebookLM sign-in) on a second company. It produced the memo and the scorecard and started five of the seven outputs; the video and the data table did not start. Other systems and a first-time NotebookLM sign-in have not been tested.
+- NotebookLM may refuse to start an output, for example because of rate or plan limits. The script retries and prints the reason; run it again later.
 - NotebookLM drafts have analyzed the wrong quarter, left cells empty although the data was in the sources, and invented analyst questions. This is why the audit step exists.
 - Sector, peer and market benchmarks need dated sources. Without them the cells are N/A.
 - Choosing different peers can change the scores materially.
