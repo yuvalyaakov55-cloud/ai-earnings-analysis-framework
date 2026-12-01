@@ -1,0 +1,5 @@
+Build a table for [Company Name] ([Ticker]) - one row per significant new
+contract/customer/partnership disclosed over the last 4 quarters, columns:
+Disclosure Date/Quarter | Customer/Partner Name (if disclosed) | Short
+Description | Estimated Financial Scope (if disclosed) | Already Reflected in
+Current-Quarter Revenue/Backlog, or Expected Only in the Future.

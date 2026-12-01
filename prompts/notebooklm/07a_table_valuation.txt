@@ -1,0 +1,4 @@
+Build a table for [Company Name] ([Ticker]): one row per multiple (P/E GAAP,
+P/E Non-GAAP, Forward P/E, EV/EBITDA, EV/Sales, FCF Yield, P/B, PEG), with columns:
+Current Value | 5-Year Mean | +1 Std Dev | -1 Std Dev | Relative Position
+(below/above/within the mean range).

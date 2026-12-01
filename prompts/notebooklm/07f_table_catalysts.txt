@@ -1,0 +1,5 @@
+Build a table for [Company Name] ([Ticker]) - one row per catalyst/event
+expected over the next 12 months, columns: Catalyst/Event | Estimated Date (if
+known) | Category (product launch / regulatory / investor conference / M&A /
+other) | Certainty Level (confirmed / expected / speculative) | Potential
+Impact on Results (positive/negative/unclear).

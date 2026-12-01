@@ -516,6 +516,10 @@ omit the improvers/decliners lists. Before output, check each conclusion against
 cites and list any mismatch.
 
 ### Step 4 - Build the HTML (data-driven, maximum detail)
+
+In this repository the HTML is produced by a script: write `analysis.json` (see
+`../docs/ANALYSIS_SCHEMA.md`) and run `python3 dashboard/build.py analysis.json scorecard.html`.
+The text below is the content specification behind the dashboard.
 Build it data-driven: write the
 `scorecard` data (metrics, values, benchmarks, sector and market scores, why-chains, sources, flags)
 as JSON in chunks per section; a reusable template renders the JSON (embedded in a script tag,

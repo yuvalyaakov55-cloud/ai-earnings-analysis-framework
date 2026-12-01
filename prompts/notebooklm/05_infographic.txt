@@ -1,0 +1,31 @@
+One professional single-page infographic (4 panels) summarizing the quarterly
+report of [Company Name] ([Ticker]), [Q_ 20__], based on all documents uploaded.
+
+Top banner: title + one overall rating (the 5-band label Excellent/Good/Mixed/Weak/Poor) + a one-sentence
+final conclusion.
+
+Business-context line (below the banner, one to two short lines only):
+business model in one sentence (how the company makes money), its competitive/
+technological advantage (Moat) in one sentence, and the total addressable
+market (TAM) if known from a source.
+
+Panel 1 - The Foundation (Income Statement): revenue, net income, FCF - current
+values + YoY trend. If a significant new contract/customer was disclosed this
+quarter, add one small chip for it next to the panel. One VERDICT line at the
+bottom of the panel.
+
+Panel 2 - The Momentum: LTM growth (revenue/EPS/FCF), the EPS beat/miss streak
+vs. consensus, Forward P/E. VERDICT line.
+
+Panel 3 - The Price (Valuation): current P/E, EV/Sales, EV/EBITDA vs. the 5-year mean
+and ±1 standard-deviation bands. VERDICT line: cheap/expensive/fair relative to
+history.
+
+Panel 4 - The Allocation (Capital and Management): FCF Yield vs. its mean, buyback
+spend and diluted share count over time, analyst price-target range (high/
+average/low). At the bottom of the panel - one key catalyst expected over the
+next 12 months, with an estimated date if known. VERDICT line.
+
+Instructions: use precise numbers only (no estimates), clean and readable
+design, clear icons for risk (red) and opportunity (green) where relevant. Do
+not invent data.

@@ -1,0 +1,6 @@
+Build a table for [Company Name] ([Ticker]) - one row for each of the last 8
+quarters, columns: Quarter | Revenue Guidance Given (range) | Actual Revenue |
+Beat/Missed/Met | EPS Guidance Given (range) | Actual EPS | Beat/Missed/Met.
+Purpose of the table: to reveal whether management tends to give conservative
+guidance (and consistently beats it) or aggressive guidance (and frequently
+misses it).

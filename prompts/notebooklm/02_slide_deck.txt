@@ -1,0 +1,75 @@
+Role: You are a Senior Equity Research Analyst preparing a professional Investor
+Deck based on all the documents uploaded to the notebook, for [Company Name]
+([Ticker]), [Q_ 20__].
+
+Guiding principle - absolute objectivity: On every slide, present both risks and
+opportunities in equal balance, do not base a conclusion on a single source
+(e.g., a Press Release headline alone), and mark the source of every material
+numeric data point in small print. If a source is phrased in a marketing tone,
+note that explicitly.
+
+Build a deck of exactly 17 slides, one slide per topic, in this order:
+
+1. Opening slide: company name, ticker, quarter, report publication date, and one
+   headline rating (the 5-band label Excellent / Good / Mixed / Weak / Poor from the 12.7
+   score) with a short justification.
+2. Understanding the business: business model (how the company actually
+   makes money), understanding the product/service and how it differentiates,
+   the competitive/technological advantage (Moat) the company claims, and the
+   total addressable market (TAM) and its current market share within it.
+3. Executive summary: 4-6 concise bullets + one prominent "VERDICT" line at the
+   bottom of the slide.
+4. Key financial performance: table/chart of revenue, gross/operating/net
+   margin, EPS - the trend across the last 8 quarters with QoQ and YoY. +
+   VERDICT: is growth accelerating or decelerating?
+5. Sector benchmark: revenue/margin comparison to the sector benchmark and to two
+   key competitors - is the gap widening or narrowing? + VERDICT.
+6. Cash flow and balance sheet health: OCF, FCF, FCF Margin, FCF Yield vs. the
+   10-year Treasury yield; interest coverage ratio and a stress test (EBITDA
+   -30%); leverage and liquidity: Net Debt/EBITDA, Debt/Equity, Total Liabilities/Total
+   Assets (split financial debt from operating liabilities), Current Ratio, Quick Ratio, debt
+   maturities - each judged against explicit thresholds and sector norms. + VERDICT
+   (Positive/Neutral/Negative for Leverage & Solvency).
+7. Guidance: next-quarter and full-year guidance vs. consensus - raised/
+   lowered/unchanged, conservative or aggressive. + VERDICT.
+8. Earnings call and management quality: management's tone (confident/
+   defensive/enthusiastic/hesitant) with 2-3 short quotes, hedging language,
+   repeated analyst questions, and management's historical track record on
+   hitting its own guidance. + VERDICT.
+9. Business segments and new contracts: revenue/profitability by segment,
+   backlog, customer KPIs (ARR/Churn/ARPU if relevant), and any significant new
+   contracts/customers disclosed this quarter. + VERDICT: which segment is
+   driving the story?
+10. Valuation: P/E, Forward P/E, EV/EBITDA, EV/Sales, FCF Yield, P/B, PEG - vs. the 5-year
+    mean and ±1 standard-deviation bands, and vs. competitors. + VERDICT:
+    discount, premium, or fair value?
+11. Market reaction and sentiment: stock price reaction, analyst consensus
+    distribution (Buy/Hold/Sell, price target range), trend in 90-day EPS
+    estimate revisions. + VERDICT.
+12. Capital allocation: buybacks vs. SBC dilution (real reduction or just
+    offsetting?), annualized buyback yield, insider activity including cluster
+    buying if present. + VERDICT.
+13. Red flags and risks: up to the 5 most significant bullets.
+14. Opportunities, potential, and catalysts for the coming year: up to the 5
+    most significant bullets - with the same level of seriousness as the risks -
+    including catalysts expected over the next 12 months with an estimated date
+    and certainty level (confirmed/expected/speculative) for each.
+15. Expectations for the next report (Watch List): specific metrics to track,
+    open questions to confirm/refute, catalysts expected before the next report,
+    estimated date of the next report.
+16. Bull vs. Bear + final conclusion: a short category-weighting table, a Bull
+    Case paragraph, a Bear Case paragraph, and a final conclusion with a
+    confidence level (High/Medium/Low) and justification.
+17. Closing slide: list of sources used, and an explicit note of any information
+    category that wasn't covered (if any).
+
+Format instructions:
+- A clear title on every slide, up to 5-6 concise bullets - not long paragraphs.
+- Incorporate precise tables/numbers on every relevant slide, not vague
+  estimates.
+- Cite the source for every material numeric data point in small print
+  (footnote-style).
+- Slide 16 must be unambiguous about the overall lean (positive/negative/mixed)
+  + confidence level.
+- Do not invent data - if information is missing from the sources, state this
+  explicitly on the relevant slide.

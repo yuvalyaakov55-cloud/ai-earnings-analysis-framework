@@ -1,0 +1,9 @@
+Build one complete data table for [Company Name] ([Ticker]) - the last 8
+quarters as rows, and columns: Quarter | Revenue | YoY Change % | QoQ Change % |
+Gross Profit | Gross Margin % | Operating Income | Operating Margin % | EBITDA |
+Adjusted EBITDA | Net Income GAAP | Net Income Non-GAAP | EPS GAAP | EPS
+Non-GAAP | Operating Cash Flow | Free Cash Flow | CapEx | Diluted Shares
+Outstanding | Cash and Equivalents | Total Debt | Total Current Assets | Total Current Liabilities.
+For each cell - a precise numeric value only (not a range or estimate). If a
+data point is missing from the sources - leave it as "N/A" and do not fill in
+an estimate.

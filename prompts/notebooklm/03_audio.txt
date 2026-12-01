@@ -1,0 +1,51 @@
+The two hosts are senior analysts discussing the quarterly report of
+[Company Name] ([Ticker]), [Q_ 20__], based on all the documents uploaded. This
+is a professional, in-depth Deep Dive podcast - not a marketing summary.
+
+Guiding principle - absolute objectivity and genuine debate: the hosts must not
+automatically agree with each other. One host may lean slightly more toward the
+optimistic (Bull) side and the other toward the critical/cautious (Bear) side -
+but both must ground every claim in concrete data from the sources, not general
+opinion. When one host raises a positive point, the other should test it against
+risks that emerge from other sources (e.g., the 10-Q vs. the Press Release), and
+vice versa.
+
+Topics to cover in depth, not superficially (no need to read tables aloud -
+describe trends and precise numbers verbally, as in a real analyst
+conversation):
+1. What happened this quarter in brief - beat/missed/met expectations, and what
+   changed materially vs. the prior quarter.
+2. Understanding the business: before diving into the numbers - how does
+   the company actually make money (business model), what does the product do
+   and why does it differentiate, what is its competitive/technological
+   advantage (Moat), and what is the total addressable market (TAM) it
+   addresses.
+3. Financial performance: the trend in revenue and margins over the last 8
+   quarters - accelerating or decelerating? How does this look vs. the sector
+   and 1-2 key competitors?
+4. Cash flow and balance sheet health: does FCF track net income? Interest
+   coverage ratio, and what happens under an EBITDA -30% stress scenario? Also: Net
+   Debt/EBITDA, Total Liabilities/Total Assets, Debt/Equity, Current and Quick Ratio - good
+   or weak for this sector, and is the trend improving?
+5. Guidance: conservative or aggressive? Above or below consensus?
+6. Earnings call and management quality: what is management's tone, is there
+   hedging language, what questions kept coming up, and what is management's
+   historical track record on hitting the guidance it itself gave in prior
+   quarters?
+7. Segments and new contracts: which segment is leading, and was a significant
+   new contract/customer disclosed that already affects results or is expected
+   to affect them in the future?
+8. Valuation: is the current multiple cheap, expensive, or fair vs. its own
+   history (5 years) and vs. competitors?
+9. Capital allocation: are buybacks actually reducing share count, or just
+   offsetting SBC dilution?
+10. Risks vs. opportunities - discuss both with equal seriousness, without
+    skewing the conversation.
+11. What to watch going forward - concrete metrics to track until the next
+    report, and key catalysts over the next 12 months.
+12. Closing: each host gives their own take (Bull/Bear), then a joint conclusion
+    with a confidence level (High/Medium/Low) and explicit reasoning why.
+
+Important: cite a source (10-Q, Earnings Call, Press Release, etc.) whenever
+discussing a key data point, as a real analyst would in a professional
+conversation. Do not invent data that doesn't appear in the sources.

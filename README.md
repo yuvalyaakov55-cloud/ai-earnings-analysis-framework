@@ -1,37 +1,83 @@
 # AI-Assisted Earnings Analysis Framework
 
-A structured workflow for in-depth, objective analysis of U.S. public company earnings reports.
+A repeatable workflow for in-depth, objective analysis of U.S. public company earnings reports: one ticker in, a NotebookLM notebook with seven outputs and an interactive HTML scorecard out.
 
 **Yuval Yaakov** · Independent project · Run with Claude Code and NotebookLM
 
 > Research and learning project. Nothing here is investment advice. AI output can be wrong and must be checked against the original filings.
 
-## What it does
+## Quick start
 
-Given a stock ticker, the workflow collects the quarter's filings, call transcript and market sources, loads them into a NotebookLM notebook, runs a fixed analyst framework over them, and checks the draft against the original documents.
+### What you need
 
-The guiding rule is objectivity: all sources are reviewed before a conclusion, risks and opportunities get equal depth, and a figure that is not in the sources is reported as N/A instead of being estimated.
+| Requirement | Why |
+|---|---|
+| Python 3.10 or later, git, macOS or Linux (Windows: use WSL) | Runs the scripts |
+| A Google account with access to [NotebookLM](https://notebooklm.google.com) | Creates the notebook and the seven outputs. Plan limits and rate limits apply |
+| [Claude Code](https://claude.com/claude-code) and an Anthropic account | Runs the protocol |
+| [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | The connection between Claude Code and NotebookLM. A **third-party project by Teng Lin (MIT), not part of this repository**; `setup.sh` installs it from the Python package index. It uses unofficial Google interfaces and may stop working |
+| Your own market data access (optional) | Valuation, beta, consensus and benchmarks. Without it those parts show as missing |
+
+### Steps
+
+```bash
+# 1. Get the project
+git clone https://github.com/yuvalyaakov55-cloud/ai-earnings-analysis-framework.git
+cd ai-earnings-analysis-framework
+
+# 2. Install the third-party NotebookLM tool into a local environment
+./setup.sh
+
+# 3. Connect NotebookLM (opens a browser; sign in with your own Google account)
+source .venv/bin/activate
+notebooklm login
+notebooklm auth check --test
+
+# 4. Start Claude Code in this folder
+claude
+```
+
+5. Inside Claude Code type `/earnings-analysis TICKER` (for example `/earnings-analysis NVDA`). Claude Code loads the [skill](.claude/skills/earnings-analysis/SKILL.md) from this folder and asks for permission before running commands.
+6. Results: the seven outputs are in your NotebookLM notebook; the memo, data file and scorecard are in `work/TICKER/`.
+
+Copying one command is not enough on its own: the skill, the prompts and the scripts work together, so run Claude Code from the cloned folder.
+
+## What you get
+
+| Output | Made by |
+|---|---|
+| Analyst report, slide deck, audio overview, video explainer, infographic, mind map, data table | NotebookLM |
+| Verified memo (sections 0–12) | Claude Code |
+| Interactive HTML scorecard | [dashboard/build.py](dashboard/build.py) |
+
+**[Every output with its command and full prompt →](docs/OUTPUTS.md)**
+
+### Same format, different content
+The prompts, the scoring rules and the scorecard layout are fixed, so every user gets the same structure. The content is not identical between runs: it depends on the sources collected, the peers chosen, the data you have access to, the date and the model output.
+
+## How it works
 
 ```mermaid
 flowchart LR
     A[Ticker] --> B[Source gathering]
     B --> C[NotebookLM notebook<br/>CURRENT / PRIOR labels]
     C --> D[Fact sheet from filings]
-    D --> E[Analysis prompt<br/>anchored to the quarter]
-    E --> F[NotebookLM outputs]
-    E --> G[Audit against filings]
-    D --> H[Scorecard dashboard<br/>built by Claude Code]
-    G --> H
+    D --> E[Filled and anchored prompts]
+    E --> F[Seven NotebookLM outputs]
+    D --> G[analysis.json<br/>values verified]
+    G --> H[HTML scorecard]
+    F --> I[Audit against filings]
+    I --> J[Memo]
 ```
 
-It is **semi-automated**: Claude Code runs the commands, and every draft goes through a verification step before it is trusted. See [workflow/PROCESS.md](workflow/PROCESS.md).
+It is **semi-automated**: Claude Code runs the steps, you approve them, and every draft goes through verification before it is trusted.
 
 ## What is mine and what is not
 
 | Part | Origin |
 |---|---|
-| Analysis framework, output prompts, source checklist, scoring rubric, quality-control process | This project. Written and iterated with the help of AI models |
-| Command-line access to NotebookLM | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) by Teng Lin (MIT). Used as is, not built here. It relies on unofficial Google interfaces and may break |
+| Analysis framework, prompts, source checklist, scoring rubric, skill, scripts, scorecard engine and dashboard | This project. Written and iterated with the help of AI models |
+| Command-line access to NotebookLM | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) by Teng Lin (MIT). Used as is, not built here |
 | Agent that runs the workflow | [Claude Code](https://claude.com/claude-code) by Anthropic |
 | Source-grounded generation | [NotebookLM](https://notebooklm.google.com) by Google |
 
@@ -44,10 +90,19 @@ It is **semi-automated**: Claude Code runs the commands, and every draft goes th
 
 | Path | Content |
 |---|---|
-| [prompts/](prompts/) | Master analysis prompt, condensed NotebookLM prompt, prompts for each output |
+| [.claude/skills/earnings-analysis/](.claude/skills/earnings-analysis/SKILL.md) | The protocol Claude Code follows |
+| [prompts/](prompts/) | Master prompt, artifact prompts, anchor template, ready-to-use files in `notebooklm/` |
 | [sources/](sources/) | Recommended source checklist |
-| [workflow/](workflow/) | Process description and the generation script |
-| [examples/](examples/) | A worked example on NVIDIA, Q3 fiscal 2027: [full memo](examples/NVDA-Q3-FY2027/report.md), [HTML scorecard](examples/NVDA-Q3-FY2027/scorecard.html) and [audit log](examples/NVDA-Q3-FY2027/audit-log.md) |
+| [dashboard/](dashboard/) | Scoring engine, template and builder |
+| [workflow/](workflow/) | Process description and scripts |
+| [docs/](docs/) | Outputs and prompts, data file format |
+| [examples/](examples/) | NVIDIA, Q3 fiscal 2027: [memo](examples/NVDA-Q3-FY2027/report.md), [scorecard](examples/NVDA-Q3-FY2027/scorecard.html), [data file](examples/NVDA-Q3-FY2027/analysis.json), [audit log](examples/NVDA-Q3-FY2027/audit-log.md) |
+
+To rebuild the example scorecard (no accounts needed):
+
+```bash
+python3 dashboard/build.py examples/NVDA-Q3-FY2027/analysis.json scorecard.html
+```
 
 ## Analysis sections
 
@@ -65,28 +120,13 @@ It is **semi-automated**: Claude Code runs the commands, and every draft goes th
 11. Next-quarter watch list
 12. Balanced summary, bull and bear cases, confidence level
 
-## Outputs
-
-Analyst report, slide deck, audio overview, video explainer, infographic, mind map and data tables from NotebookLM, plus an HTML scorecard dashboard built by Claude Code. Video, audio and infographic generation can be rate-limited by Google.
-
 ## Viewing the scorecard
 
 The scorecard is a single interactive page: choose a quarter and range, hide chart series, switch to percent of revenue, explore each metric and its scoring steps, compare peers and try next-quarter scenarios. GitHub shows HTML files as source code. Download [scorecard.html](examples/NVDA-Q3-FY2027/scorecard.html) and open it in a browser. The example shows category scores based on company filings only; the overall score appears in the real output.
 
-## Getting started
-
-```bash
-pip install "notebooklm-py[browser]"
-notebooklm login
-notebooklm create "TICKER - Quarter Earnings Analysis" --json
-notebooklm source add "<filing url>" -n <notebook_id>
-./workflow/scripts/generate_report.sh <notebook_id> my_prompt.txt <source_id> [<source_id> ...]
-```
-
-Fill the `ANCHOR` line and the company placeholders in the [condensed prompt](prompts/NotebookLM_Condensed_Prompt.md) before running.
-
 ## Known limitations
 
+- The skill has not yet been tested on a fresh installation from start to finish.
 - NotebookLM drafts have analyzed the wrong quarter, left cells empty although the data was in the sources, and invented analyst questions. This is why the audit step exists.
 - Sector, peer and market benchmarks need dated sources. Without them the cells are N/A.
 - Choosing different peers can change the scores materially.

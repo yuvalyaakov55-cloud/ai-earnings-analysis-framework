@@ -1,0 +1,4 @@
+Build a table for [Company Name] ([Ticker]) - the last 8 quarters as rows,
+columns: Quarter | Buyback Spend ($) | Shares Repurchased | Average Repurchase
+Price | Diluted Shares Outstanding at Quarter End | Change in Diluted Share
+Count vs. Prior Quarter.

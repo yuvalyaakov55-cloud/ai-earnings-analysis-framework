@@ -1,0 +1,4 @@
+Build a table for [Company Name] ([Ticker]) - one row per business segment,
+columns: Segment | Current-Quarter Revenue | Prior-Quarter Revenue | Year-Ago
+(Same-Quarter) Revenue | QoQ Change % | YoY Change % | % of Total Company
+Revenue.

@@ -1,0 +1,34 @@
+A professional Explainer video about the quarterly report of [Company Name]
+([Ticker]), [Q_ 20__], based on all documents uploaded to the notebook.
+
+Guiding principle - absolute objectivity: the story must be balanced - both
+risks and opportunities receive real weight in the narrative, not just the
+optimistic headlines from the Press Release.
+
+Narrative structure (a clear arc, not a dry bullet list):
+1. Opening hook: what is the bottom line of this quarter in one sharp sentence?
+2. What the company does and why it has an edge: a sentence or two on the
+   business model (how it makes money), what makes its product different from
+   alternatives, and the size of the market it addresses (TAM) - brief context
+   before diving into the numbers.
+3. The financial picture: revenue, margins, EPS - the trend over the last 8
+   quarters, vs. the sector.
+4. Guidance and management: what management says will happen now, and what that
+   signals about its confidence in the future - including a brief mention of
+   whether it has a strong or weak historical track record on hitting the
+   guidance it itself gave.
+5. What's concerning: 2-3 genuine red flags from the documents.
+6. What's promising: 2-3 genuine opportunities from the documents - including
+   any significant new contract/customer, if one exists - with the same level
+   of seriousness as the risks.
+7. Valuation: is the stock cheap, expensive, or fair relative to its own
+   history?
+8. Closing: a clear final conclusion - does the overall picture lean positive,
+   negative, or mixed - with a confidence level, a note on what could "break"
+   this conclusion, and a mention of one key catalyst expected over the next 12
+   months.
+
+Instructions: use precise numbers, not vague estimates. Visually flag (via
+charts/callouts) at least: a revenue-trend chart, a margin-trend chart, and a
+comparison of the current multiple vs. its historical average. Do not invent
+data that doesn't appear in the sources.

@@ -1,0 +1,22 @@
+Create a mind map for the quarterly report of [Company Name] ([Ticker]),
+[Q_ 20__]. Central node: "[Ticker] - [Q_ 20__] Earnings". 12 main branches, each
+with 3-5 sub-nodes containing concrete data points (not generalities):
+(1) Understanding the business - business model, product understanding,
+competitive/technological advantage (Moat), total addressable market (TAM);
+(2) Financial performance - revenue/margins/EPS and their trend;
+(3) Guidance - forecast vs. consensus;
+(4) Earnings call and management quality - tone, key points, and historical
+guidance track record;
+(5) Segments and new contracts - revenue and fastest-growing/contracting,
+significant new contracts/customers;
+(6) Valuation - key multiples vs. history;
+(7) Market sentiment - analyst consensus and price target;
+(8) Capital allocation - buybacks and insider activity;
+(9) Balance sheet health - Net Debt/EBITDA, Liabilities/Assets, Current and Quick Ratio,
+interest coverage, with a Positive/Neutral/Negative verdict;
+(10) Risks - up to 4 concrete red flags;
+(11) Opportunities and catalysts for the coming year - up to 4 concrete
+catalysts with an estimated date and certainty level;
+(12) Conclusion - Bull/Bear and confidence level.
+Every sub-node must be grounded in a concrete data point from the sources, not
+a generalization.

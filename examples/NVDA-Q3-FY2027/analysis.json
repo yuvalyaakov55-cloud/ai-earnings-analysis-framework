@@ -1,0 +1,467 @@
+{
+ "company": {
+  "name": "NVIDIA",
+  "ticker": "NVDA",
+  "quarter": "Q3 fiscal 2027",
+  "meta": "Quarter ended October 25, 2026 · Reported November 17, 2026 · Built with Claude Code from company filings"
+ },
+ "example": true,
+ "notice": "This is an illustrative example only. It shows what the output looks like. Only figures from company filings and releases are displayed. Anything that depends on external data sources is not displayed here; each such place is marked, and in the real output the data appears there. In practice, results will look different for every user, depending on the sources, peers, timing, data access and model output used. Not investment advice.",
+ "hideOverall": true,
+ "hiddenCategories": ["Valuation", "Capital return and sentiment"],
+ "quarters": ["Q3 FY25", "Q4 FY25", "Q1 FY26", "Q2 FY26", "Q3 FY26", "Q4 FY26", "Q1 FY27", "Q2 FY27", "Q3 FY27"],
+ "yearAgo": {
+  "rev": [18120, 22103, 26044, 30040],
+  "eps": [0.37, 0.49, 0.6, 0.67],
+  "shares": [24940, 24900, 24890, 24848]
+ },
+ "series": {
+  "rev": [35082, 39331, 44062, 46743, 57006, 68127, 81615, 96221, 115844],
+  "cogs": [8926, 10608, 17394, 12890, 15157, 17034, 20458, 24079, 29168],
+  "gp": [26156, 28723, 26668, 33853, 41849, 51093, 61157, 72142, 86676],
+  "rd": [3390, 3714, 3989, 4291, 4705, 5512, 6321, 7054, 7454],
+  "sga": [897, 975, 1041, 1122, 1134, 1282, 1300, 1354, 1702],
+  "oi": [21869, 24034, 21638, 28440, 36010, 44299, 53536, 63734, 77520],
+  "pretax": [22316, 25217, 21910, 31206, 37936, 50397, 69903, 71507, 79017],
+  "tax": [3007, 3126, 3135, 4784, 6026, 7437, 11582, 11819, 13730],
+  "ni": [19309, 22091, 18775, 26422, 31910, 42960, 58321, 59688, 65287],
+  "eps": [0.78, 0.89, 0.76, 1.08, 1.3, 1.76, 2.39, 2.46, 2.7],
+  "shares": [24774, 24706, 24611, 24532, 24483, 24432, 24391, 24285, 24186],
+  "sbc": [1252, 1321, 1474, 1624, 1655, 1633, 1928, 2027, 2088],
+  "da": [478, 543, 611, 668, 752, 811, 997, 1127, 1254],
+  "ocf": [17629, 16628, 27414, 15365, 23750, 36190, 50344, 24077, 48253],
+  "capex": [813, 1077, 1227, 1894, 1637, 1284, 1757, 2677, 4422],
+  "fcf": [16787, 15519, 26135, 13450, 22089, 34902, 48554, 21341, 43777],
+  "cashsec": [38487, 43210, 53691, 56791, 60608, 62556, 80572, 99369, 97731],
+  "ar": [17693, 23065, 22132, 27808, 33391, 38466, 40710, 63059, 81033],
+  "inv": [7654, 10080, 11333, 14962, 19784, 21403, 25797, 31575, 39724],
+  "ca": [67640, 80126, 89935, 102219, 116492, 125605, 150995, 197412, 221994],
+  "ap": [5353, 6310, 7331, 9064, 8624, 9812, 13097, 15059, 21074],
+  "cl": [16479, 18047, 26542, 24257, 26075, 32163, 43884, 43019, 54361],
+  "std": [0, 0, 0, 0, 999, 999, 1000, 1000, 0],
+  "ltd": [8462, 8463, 8464, 8466, 7468, 7469, 7470, 32366, 32371],
+  "lease": [1490, 1519, 1521, 1831, 2014, 2572, 3878, 4985, 5777],
+  "tl": [30114, 32274, 41411, 40609, 42251, 49510, 64000, 91288, 105522],
+  "ta": [96013, 111601, 125254, 140740, 161148, 206803, 259474, 320272, 372188],
+  "eq": [65899, 79327, 83843, 100131, 118897, 157293, 195474, 228984, 266666],
+  "interest": [null, null, null, null, null, null, null, null, null]
+ },
+ "guide": [null, 37500, 43000, 45000, 54000, 65000, 78000, 91000, 108000],
+ "oneOffGains": {
+  "values": [37, 727, -175, 2247, 1354, 5491, 15936, 7771, 1767],
+  "taxRate": 0.21
+ },
+ "keySeries": {
+  "name": "Data Center",
+  "values": [null, 35600, 39100, 41100, 51200, 62300, 75200, 89000, 107600]
+ },
+ "peers": [
+  {
+   "name": "AMD",
+   "rev": 13377,
+   "rev_prev": 11536,
+   "rev_ya": 9246,
+   "rev_prev_ya": 7685,
+   "eps": 1.46,
+   "eps_ya": 0.75,
+   "cogs": 6167,
+   "gp": 7210,
+   "rd": 2803,
+   "sga": 1298,
+   "oi": 2832,
+   "pretax": 1868,
+   "tax": -555,
+   "ni": 2428,
+   "shares": 1661,
+   "shares_ya": 1641,
+   "sbc": 523,
+   "da": 773,
+   "ocf": 1202,
+   "capex": 648,
+   "fcf": 554,
+   "cash": 15776,
+   "ar": 9209,
+   "inv": 11463,
+   "ca": 39471,
+   "ap": 7756,
+   "cl": 14486,
+   "std": 0,
+   "ltd": 7079,
+   "lease": 1837,
+   "ta": 94812,
+   "eq": 68389,
+   "cash_p": 13111,
+   "ar_p": 7281,
+   "inv_p": 8468,
+   "ta_p": 84464,
+   "eq_p": 67224,
+   "debt_p": 4276,
+   "ttm_rev": [10270, 10253, 11536, 13377],
+   "ttm_eps": [0.92, 0.84, 1.38, 1.46],
+   "ttm_oi": [1752, 1476, 1990, 2832],
+   "ttm_da": [751, 757, 765, 773],
+   "ttm_fcf": [2082, 2566, 1558, 554],
+   "interest": 62,
+   "ttm_int": [36, 37, 37, 62],
+   "guide": 13000,
+   "buyback": 0
+  },
+  {
+   "name": "Broadcom",
+   "rev": 29591,
+   "rev_prev": 22187,
+   "rev_ya": 15952,
+   "rev_prev_ya": 15004,
+   "eps": 2.68,
+   "eps_ya": 0.85,
+   "cogs": 9135,
+   "gp": 20456,
+   "rd": 2895,
+   "sga": 996,
+   "oi": 15955,
+   "pretax": 15275,
+   "tax": 2187,
+   "ni": 13088,
+   "shares": 4887,
+   "shares_ya": 4860,
+   "sbc": 2019,
+   "da": 2213,
+   "ocf": 14197,
+   "capex": 532,
+   "fcf": 13665,
+   "cash": 23975,
+   "ar": 13707,
+   "inv": 4523,
+   "ca": 52173,
+   "ap": 4000,
+   "cl": 20838,
+   "std": 2252,
+   "ltd": 57167,
+   "lease": 0,
+   "ta": 188148,
+   "eq": 99690,
+   "cash_p": 19628,
+   "ar_p": 10830,
+   "inv_p": 4328,
+   "ta_p": 179158,
+   "eq_p": 87691,
+   "debt_p": 64907,
+   "ttm_rev": [18015, 19311, 22187, 29591],
+   "ttm_eps": [1.74, 1.5, 1.91, 2.68],
+   "ttm_oi": [7508, 8563, 10788, 15955],
+   "ttm_da": [2233, 2153, 2165, 2213],
+   "ttm_fcf": [7466, 8010, 10262, 13665],
+   "interest": 778,
+   "ttm_int": [761, 801, 776, 778],
+   "guide": 29400,
+   "buyback": 0
+  }
+ ],
+ "benchmarks": {},
+ "external": {},
+ "text": {
+  "thesis": "Very high growth and margins with a net-cash balance sheet, while working-capital days and large off-balance-sheet commitments are the weak points.",
+  "strengths": [
+   "Revenue $115.8B, 103.2% year over year; 8 of 8 quarters above the company outlook.",
+   "Operating margin 66.9% against AMD 21.2% and Broadcom 53.9%.",
+   "Net cash; total liabilities 28.4% of assets."
+  ],
+  "weaknesses": [
+   "Days sales outstanding 64 and cash conversion cycle 122 days, behind Broadcom.",
+   "Trailing accruals 25.3% of average assets.",
+   "$518B of future commitments and up to $118B of guarantees."
+  ],
+  "leverageNotes": [
+   ["Strict quick ratio (excluding public equity)", "2.48x"],
+   ["Debt maturities", "Long-term notes 2028 to 2060"]
+  ],
+  "breakdowns": [
+   {
+    "section": "cash",
+    "title": "Inventory composition",
+    "sub": "October 25 vs January 25, 2026 · $ millions",
+    "series": ["Oct 2026", "Jan 2026"],
+    "items": [
+     ["Raw materials", 15802, 3807],
+     ["Work in process", 17767, 8822],
+     ["Finished goods", 6155, 8774]
+    ],
+    "unit": "$M",
+    "label": 130
+   },
+   {
+    "section": "balance",
+    "type": "stacked",
+    "title": "Future commitments by fiscal year",
+    "sub": "$ billions, as of October 25, 2026 · select a type to remove it from the stack",
+    "columns": ["Rest of FY27", "FY28", "FY29", "FY30", "FY31", "FY32+"],
+    "items": [
+     ["Supply and capacity", 69, 203, 92, 10, 8, 8],
+     ["Cloud service agreements", 2, 7, 7, 6, 4, 2],
+     ["Data center leases", 0, 1, 2, 4, 4, 63],
+     ["Equity investments", 5, 11, 2, 2, 0, 0],
+     ["Capital expenditures", 6, 0, 0, 0, 0, 0]
+    ],
+    "unit": "$B"
+   },
+   {
+    "section": "balance",
+    "title": "Maximum guarantee exposure",
+    "sub": "$118B in total; no payments made to date",
+    "series": ["$ billions"],
+    "items": [
+     ["SB Energy credit support", 105.0],
+     ["Power and systems", 9.5],
+     ["Neocloud land, power, shell", 3.5]
+    ],
+    "unit": "$B"
+   },
+   {
+    "section": "segments",
+    "title": "Market platforms",
+    "sub": "$ billions",
+    "series": ["Q3 FY27", "Q2 FY27", "Q3 FY26"],
+    "items": [
+     ["Hyperscale", 60.1, 48.7, 35.1],
+     ["AI Clouds, Industrial and Enterprise", 47.5, 40.3, 16.1],
+     ["Edge Computing", 8.2, 7.2, 5.8]
+    ],
+    "unit": "$B",
+    "label": 215
+   },
+   {
+    "section": "segments",
+    "title": "Reportable segments",
+    "sub": "$ billions",
+    "series": ["Q3 FY27", "Q2 FY27", "Q3 FY26"],
+    "items": [
+     ["Compute and Networking", 106.0, 88.3, 50.9],
+     ["Graphics", 9.8, 7.9, 6.1]
+    ],
+    "unit": "$B"
+   },
+   {
+    "section": "segments",
+    "title": "Revenue by customer headquarters",
+    "sub": "Third quarter, $ millions",
+    "series": ["Q3 FY27", "Q3 FY26"],
+    "items": [
+     ["United States", 72899, 39177],
+     ["Taiwan", 30295, 13751],
+     ["China incl. Hong Kong", 11050, 2973],
+     ["Other", 1600, 1105]
+    ],
+    "unit": "$M",
+    "label": 150
+   },
+   {
+    "section": "segments",
+    "title": "Largest direct customers",
+    "sub": "% of Q3 revenue",
+    "series": ["Share of revenue"],
+    "items": [
+     ["Direct customer 1", 14],
+     ["Direct customer 2", 11],
+     ["Direct customer 3", 11]
+    ],
+    "unit": "%",
+    "label": 140
+   }
+  ],
+  "material": [
+   ["Net gains on equity securities (Q3)", "$1,767M", "1.5%", "2.2%", "Below both materiality tests"],
+   [
+    "Net gains on equity securities (trailing 4 quarters)",
+    "$30,965M",
+    "8.6%",
+    "11.4%",
+    "Material for trailing earnings; recurring, so not stripped from scores"
+   ],
+   ["Impairment of non-marketable securities (Q3)", "$1.8B (inside the net gain)", "-", "-", "Disclosed"],
+   ["Legal settlement costs (Q3)", "$107M", "0.1%", "0.1%", "Immaterial"],
+   ["H20 inventory charge (Q1 FY26)", "about $4.5B", "10.2% of that quarter", "-", "In the 8-quarter averages as reported"],
+   ["Hopper Data Center shipments to China (Q3)", "$2.4B", "2.1%", "-", "None assumed in the Q4 outlook"]
+  ],
+  "flags": [
+   [
+    "high",
+    "Receivables and payment terms",
+    "$81.0B; DSO 64 days (company); extended terms for certain investment-grade customers"
+   ],
+   [
+    "high",
+    "Commitments and guarantees",
+    "$518B of commitments, neocloud agreements up to $32B, guarantees up to $118B"
+   ],
+   ["med", "Accruals", "25.3% of average assets on a trailing basis"],
+   [
+    "med",
+    "Inventory",
+    "$39.7B, from $21.4B in January; raw materials $15.8B from $3.8B"
+   ],
+   ["med", "Customer concentration", "Three direct customers at 14%, 11% and 11% of revenue"],
+   [
+    "med",
+    "Litigation and regulators",
+    "Securities class action filed in 2018, class certified March 2026; regulator interest in several jurisdictions (Q2 10-Q)"
+   ],
+   ["low", "China", "No Data Center compute revenue from China in the outlook"],
+   ["low", "Filing", "10-Q not filed together with the results"]
+  ],
+  "catalysts": [
+   ["Q4 FY27 results", "Next report", "Confirmed"],
+   [
+    "10-Q filing",
+    "Company: \"in the coming weeks\"",
+    "Expected"
+   ],
+   ["Vera Rubin ramp", "Under way", "Expected"],
+   ["Hugging Face acquisition closing", "Not stated", "Pending"],
+   ["Capacity of up to 2 GW in Australia", "By 2027", "Speculative"]
+  ],
+  "bull": "Growth above both peers, very high margins and a net-cash balance sheet fund large buybacks. It breaks if revenue misses the outlook or margins fall below the guided range.",
+  "bear": "Commitments, guarantees and customer financing rise while receivables and inventory absorb cash. It weakens if working-capital days fall and commitments turn into revenue.",
+  "outlookTitle": "Company outlook, Q4 FY27 (14 weeks)",
+  "outlook": [
+   ["Revenue", "$130.0B ±3%"],
+   ["Gross margin", "71% – 72%"],
+   ["Operating expenses, GAAP / non-GAAP", "$11.0B / $10.7B"],
+   ["Full-year tax rate", "16% – 18%"],
+   ["China Data Center compute", "none assumed"],
+   ["Against analyst consensus", null]
+  ],
+  "quote": "Our momentum is real.",
+  "scenario": {
+   "revenue": 130,
+   "revenueMin": 115,
+   "revenueMax": 145,
+   "revenueLow": 126.1,
+   "revenueHigh": 133.9,
+   "grossMargin": 71.5,
+   "marginMin": 68,
+   "marginMax": 76,
+   "marginLow": 71,
+   "marginHigh": 72,
+   "opex": 11.0
+  },
+  "conclusions": [
+   ["Quality vs sector", null],
+   ["Quality vs whole market", null],
+   [
+    "Growth quality",
+    "Revenue 103.2% year over year against AMD 44.7% and Broadcom 85.5%."
+   ],
+   ["Margins and returns", "Gross margin 74.8% against 53.9% and 69.1%."],
+   ["Cash quality", "Free cash flow 67.1% of net income; trailing accruals 25.3%."],
+   [
+    "Balance sheet",
+    "Net cash; liabilities 28.4% of assets; commitments sit outside the ratios."
+   ],
+   ["Earnings quality", "Trailing EPS $9.31, $8.30 without equity gains."],
+   ["Valuation", null],
+   ["Market risk", null],
+   ["Guidance and management", "Revenue above the outlook midpoint in 8 of 8 quarters."],
+   ["Trajectory", "Cash flow category 5.4 to 7.3."],
+   [
+    "Supports and risks",
+    "Supports: growth, margins, net cash. Risks: working capital, commitments."
+   ],
+   ["Catalysts and triggers", "10-Q filing; Q4 against $130.0B and a 71%–72% gross margin."],
+   ["Overall stance", null]
+  ],
+  "watch": [
+   ["Revenue", "$115.8B", "$130.0B ±3%", "below $126.1B", "above $133.9B"],
+   ["Gross margin", "74.8%", "71%–72%", "below 71%", "at or above 72%"],
+   ["Operating expenses (GAAP)", "$9.2B", "about $11.0B", "above $11.5B", "at or below $11.0B"],
+   ["DSO", "64 days", "not guided", "above 70 days", "below 60 days"],
+   ["Inventory", "$39.7B", "not guided", "growth faster than revenue", "flat or down"],
+   ["Supply commitments", "$390B", "not guided", "further steep rise", "stable or converting"],
+   ["10-Q", "not filed", "coming weeks", "restatement or new material disclosure", "filed without surprises"]
+  ],
+  "method": [
+   "Sector and market benchmarks are not used in this example, so scores can differ from the real output.",
+   "Peer quarters end on different dates. Choosing other peers can change scores materially.",
+   "The quarterly accruals ratio is scored; the trailing figure is shown because it is much higher.",
+   "Governance developments during the quarter are outside the scope of this example.",
+   "A script checked that extracted values appear in the source documents. That does not prove each value sits in the right row."
+  ],
+  "sources": [
+   [
+    "Q3 FY27 press release",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
+   ],
+   [
+    "Q3 FY27 CFO commentary",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm"
+   ],
+   [
+    "Q3 FY27 supplemental financial information",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/supplementalfinancialinfor.htm"
+   ],
+   [
+    "Q2 FY27 10-Q",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm"
+   ],
+   [
+    "Q2 FY27 press release",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm"
+   ],
+   [
+    "Q1 FY27 press release",
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm"
+   ],
+   [
+    "Q4 FY26 press release",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm"
+   ],
+   [
+    "Q3 FY26 press release",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/q3fy26pr.htm"
+   ],
+   [
+    "Q2 FY26 press release",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/q2fy26pr.htm"
+   ],
+   [
+    "Q1 FY26 press release",
+    "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026"
+   ],
+   [
+    "Q4 FY25 press release",
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm"
+   ],
+   [
+    "Q3 FY25 press release",
+    "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025"
+   ],
+   [
+    "AMD Q3 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+   ],
+   [
+    "AMD Q2 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000121/q22026991.htm"
+   ],
+   [
+    "AMD Q1 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000072/q12026991.htm"
+   ],
+   [
+    "Broadcom FQ3 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm"
+   ],
+   [
+    "Broadcom FQ2 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000051/avgo-05032026x8kxex99.htm"
+   ],
+   [
+    "Broadcom FQ1 2026 release",
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-02012026x8kxex99.htm"
+   ],
+   [
+    "Broadcom FQ4 2025 release",
+    "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000116/avgo-11022025x8kxex99.htm"
+   ]
+  ]
+ }
+}
